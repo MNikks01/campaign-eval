@@ -2,6 +2,8 @@
 
 Regression tests for LLM-written campaign copy. You register prompt versions and a golden set of cases, write a rubric of brand and compliance rules, and score every version before launch. Rule criteria are checked in code, the rest by a calibrated LLM judge, and each new version is diffed and compared pairwise against the last one. A gate endpoint and script fail CI when copy breaks a rule or regresses.
 
+![campaign-eval demo](docs/demo.gif)
+
 ## Features
 
 - **Prompt/version registry:** prompts with immutable, numbered versions (template with `{{var}}` placeholders, model, notes) and a golden set of named cases that fill the placeholders.
